@@ -1,9 +1,41 @@
 # 1.12.2
-* Entities
-* Structures
-* Commands
+## Entities
+* Archer
+* Enchanter
+* Furantur
+* Hoarder
+* Illager King
+* Necromancer
+## Structures
+* Illager Archer Tower
+* Illager Centre
+* Illager Tower
+## Commands
+* Data
+* Help
+* SpawnStructure
+* ConstructFullMultiStructure
+## Configuration
 * Configuration
+***
 
-# 1.14.3
-* Entities
-* Structures
+# 1.14.3 (WIP)
+## Entities
+* Archer
+* Enchanter
+* Furantur
+* Hoarder
+* Illager King
+* Necromancer
+* ??? (Coming Soon)
+* ??? (Coming Soon)
+## Structures
+* Illager Archer Tower
+* Illager Centre
+* Illager Tower
+* ??? (Coming Soon)
+* ??? (Coming Soon)
+* ??? (Coming Soon)
+* ??? (Coming Soon)
+* ??? (Coming Soon)
+* ??? (Coming Soon)
