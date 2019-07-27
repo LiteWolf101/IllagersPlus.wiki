@@ -7,7 +7,7 @@
 * [Illager King](https://github.com/LiteWolf101/IllagersPlus/wiki/Illager-King)
 * [Necromancer](https://github.com/LiteWolf101/IllagersPlus/wiki/Necromancer)
 ## Structures
-* Illager Archer Tower
+* [Illager Archer Tower](https://github.com/LiteWolf101/IllagersPlus/wiki/Illager-Archer-Tower)
 * Illager Centre
 * Illager Tower
 ## Commands
