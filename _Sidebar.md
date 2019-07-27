@@ -3,7 +3,7 @@
 * [Archer](https://github.com/LiteWolf101/IllagersPlus/wiki/Archer)
 * [Enchanter](https://github.com/LiteWolf101/IllagersPlus/wiki/Enchanter)
 * [Furantur](https://github.com/LiteWolf101/IllagersPlus/wiki/Furantur)
-* Hoarder
+* [Hoarder](https://github.com/LiteWolf101/IllagersPlus/wiki/Hoarder)
 * Illager King
 * Necromancer
 ## Structures
