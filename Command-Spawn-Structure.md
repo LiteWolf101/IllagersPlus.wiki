@@ -9,5 +9,5 @@ Syntax: `/illagersplus spawnStructure <x> <y> <z> <illagersplus_structure_name> 
 |`<y>`|`int`|The y coordinate of the player|
 |`<z>`|`int`|The z coordinate of the player|
 |`<illagersplus_structure_name>`|`string[structure names]`|The name of the Illagers+ structure|
-|`<rotateNone\|rotate90\|rotate180\|rotate270>`|`string[rotation vales]`|The rotational value(clockwise)|
+|`<rotateNone\|rotate90\|rotate180\|rotate270>`|`string[rotation values]`|The rotational value(clockwise)|
 |`<true\|false>`|`boolean`|Should the structure spawn entities and loot?|
