@@ -32,4 +32,4 @@ The Illager Archer Tower is a structure that contains four archers and is design
 
 |Entity|Amount|
 |:---:|:---:|
-|`Illagers_plus:archer`|4|
+|`illagers_plus:archer`|4|
