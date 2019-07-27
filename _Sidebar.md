@@ -1,7 +1,7 @@
 # 1.12.2
 ## Entities
 * [Archer](https://github.com/LiteWolf101/IllagersPlus/wiki/Archer)
-* Enchanter
+* [Enchanter](https://github.com/LiteWolf101/IllagersPlus/wiki/Enchanter)
 * Furantur
 * Hoarder
 * Illager King
