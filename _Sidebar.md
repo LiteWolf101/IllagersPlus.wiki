@@ -11,8 +11,8 @@
 * [Illager Centre](https://github.com/LiteWolf101/IllagersPlus/wiki/Illager-Centre)
 * [Illager Tower](https://github.com/LiteWolf101/IllagersPlus/wiki/Illager-Tower)
 ## Commands
-* Data
-* Help
+* [Data](https://github.com/LiteWolf101/IllagersPlus/wiki/Command-Data)
+* [Help](https://github.com/LiteWolf101/IllagersPlus/wiki/Command-Help)
 * SpawnStructure
 * ConstructFullMultiStructure
 ## Configuration
