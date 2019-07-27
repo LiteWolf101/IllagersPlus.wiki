@@ -2,7 +2,7 @@
 ## Entities
 * [Archer](https://github.com/LiteWolf101/IllagersPlus/wiki/Archer)
 * [Enchanter](https://github.com/LiteWolf101/IllagersPlus/wiki/Enchanter)
-* Furantur
+* [Furantur](https://github.com/LiteWolf101/IllagersPlus/wiki/Furantur)
 * Hoarder
 * Illager King
 * Necromancer
