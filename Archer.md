@@ -4,7 +4,7 @@
 <p>
   <img src="https://cdn.discordapp.com/attachments/425743369277276182/595696684969885798/2019-07-02_14.21.49.png">
   <br>
-  The archer is an Illager that can attack from a long distance away. It can shoot arrows and move faster than normal 
+  The archer is an illager that can attack from a long distance away. It can shoot arrows and move faster than normal 
   skeletons.
   <hr>
   Health:
