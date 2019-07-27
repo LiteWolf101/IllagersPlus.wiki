@@ -22,9 +22,6 @@ The Illager Archer Tower is a structure that contains four archers and is design
 |Taiga|
 |Desert|
 
-### Structure Pieces
-None
-
 ### Loot Chests
 
 |Loot Chest Type|Amount|
