@@ -4,7 +4,7 @@
 * [Enchanter](https://github.com/LiteWolf101/IllagersPlus/wiki/Enchanter)
 * [Furantur](https://github.com/LiteWolf101/IllagersPlus/wiki/Furantur)
 * [Hoarder](https://github.com/LiteWolf101/IllagersPlus/wiki/Hoarder)
-* Illager King
+* [Illager King](https://github.com/LiteWolf101/IllagersPlus/wiki/Illager-King)
 * Necromancer
 ## Structures
 * Illager Archer Tower
