@@ -16,7 +16,7 @@
 * [Spawn Structure](https://github.com/LiteWolf101/IllagersPlus/wiki/Command-Spawn-Structure)
 * [Construct Full Multistructure](https://github.com/LiteWolf101/IllagersPlus/wiki/Command-Construct-Full-Multistructure)
 ## Configuration
-* Configuration
+* [Configuration](https://github.com/LiteWolf101/IllagersPlus/wiki/Configuration)
 ***
 
 # 1.14.3 (WIP)
