@@ -2,7 +2,7 @@
 
 ![illager_centre](https://cdn.discordapp.com/attachments/425743369277276182/595722031018934432/2019-07-02_15.55.38.png)
 
-The Illager Centre is a structure that acts as the meeting place or small outlook fort for illagers. Inside, they project very important and rare loot.
+The Illager Centre is a structure that acts as the meeting place or small outlook fort for illagers. Inside, they protect very important and rare loot.
 
 ## Statistics
 
