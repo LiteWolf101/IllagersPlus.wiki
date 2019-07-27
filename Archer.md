@@ -18,7 +18,7 @@
       <th>Enchants</th>
     </tr>
     <tr>
-      <td>1x miencraft:bow</td>
+      <td>miencraft:bow</td>
       <td>None</td>
     </tr>
   </table>
