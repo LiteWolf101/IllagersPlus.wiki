@@ -13,7 +13,7 @@
 ## Commands
 * [Data](https://github.com/LiteWolf101/IllagersPlus/wiki/Command-Data)
 * [Help](https://github.com/LiteWolf101/IllagersPlus/wiki/Command-Help)
-* SpawnStructure
+* [SpawnStructure](https://github.com/LiteWolf101/IllagersPlus/wiki/Command-Spawn-Structure)
 * ConstructFullMultiStructure
 ## Configuration
 * Configuration
