@@ -19,7 +19,7 @@
 * [Configuration](https://github.com/LiteWolf101/IllagersPlus/wiki/Configuration)
 ***
 
-# 1.14.3 (WIP)
+# 1.14.4 (WIP)
 ## Entities
 * Archer
 * Enchanter
